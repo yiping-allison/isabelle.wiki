@@ -1,6 +1,8 @@
 # Queue
 
-**Queue** is designed to 
+**Queue** is designed to handle events signup hosted by server members.
+
+`queue` is used to register for an existing event. `unregister` is used to remove yourself from a queue you're in.
 
 ## Commands
 
@@ -17,6 +19,8 @@ Command | Description
 
 ---
 
-[![Image from Gyazo])
+[![Image from Gyazo](https://i.gyazo.com/c63ebdb993a5c14d360a3b1ada8b0b85.gif)](https://gyazo.com/c63ebdb993a5c14d360a3b1ada8b0b85)
 
-[![Image from Gyazo])
+[![Image from Gyazo](https://i.gyazo.com/d1fea31c94bb04a7f7c6c1dfc69a2dd5.gif)](https://gyazo.com/d1fea31c94bb04a7f7c6c1dfc69a2dd5)
+
+[![Image from Gyazo](https://i.gyazo.com/3216c6e90baec566db67b5f4745a0228.gif)](https://gyazo.com/3216c6e90baec566db67b5f4745a0228)
