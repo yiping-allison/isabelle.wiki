@@ -1,12 +1,22 @@
 # Event
 
-**Event** is designed to 
+**Event** is designed to handle server-wide Animal Crossing New Horizons visitation gatherings. For example, discord members can set events to invite other server members when Celeste, Daisy Mae, or Saharah is on their island.
+
+The **event** command requires two parameters: _limit_ and _msg_.
+
+`limit` must be a number value between 1 to 20. It represents the max amount of queue individuals for your event.
+
+`msg` is a short note to people planning on queuing for your event. `msg` notes cannot contain punctuation marks.
+
+Both `limit` and `msg` values need to be enclosed in quotes.
+
+To prevent overloading, **events are automatically deleted every two hours or so**. Events can also be **closed by either the event host, or an administrator with bot control**.
 
 ## Commands
 
 Command | Description
 ------------ | -------------
-1 `?event saharah limit="#" msg="your message"`| Creates a visitation event for Saharah. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably listing out names of high demand rugs/wallpapers/floors being sold.*
+1 `?event saharah limit="#" msg="your message"`| Creates a visitation event for Saharah. # = Maximum number of visitors allotted by host (Max queue is set at 20).
 2 `?event celeste limit="#" msg="your message"`| Creates a visitation event for Celeste. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably mention if there's an ongoing meteor shower or not.*
 3 `?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably naming the DIY.*
 4 `?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably list price of turnips.*
@@ -16,15 +26,15 @@ Command | Description
 
 ## Examples
 
-1. `?event saharah limit="6" msg="white rose rug, stormy night wallpaper, castle flooring"`
-2.  `?event celeste limit="2" msg="Come get your DIY! No meteor shower ='("`
+1. `?event saharah limit="6" msg="white rose rug stormy night wallpaper castle flooring"`
+2.  `?event celeste limit="2" msg="No meteor shower"`
 3. `?event diy limit="4" msg="Cheri is handing out golden armor DIY"`
-4. `?event daisymae limit="6" msg="Turnips on sale for 91 bells!"`
-5.  `?event daisymae limit="6" msg="Come wish upon a star with me! Staying open for 1 hr."`
+4. `?event daisymae limit="6" msg="Turnips on sale for 91 bells"`
+5.  `?event daisymae limit="6" msg="Staying open for 1 hr"`
 6. `?close event 1234`
 
 ---
 
-[![Image from Gyazo])
+[![Image from Gyazo](https://i.gyazo.com/5aaa469f6f0be587276ff65b0274e268.gif)](https://gyazo.com/5aaa469f6f0be587276ff65b0274e268)
 
-[![Image from Gyazo])
+[![Image from Gyazo](https://i.gyazo.com/d9dbb8e2293345ee4b1b91fd7024c33f.gif)](https://gyazo.com/d9dbb8e2293345ee4b1b91fd7024c33f)
