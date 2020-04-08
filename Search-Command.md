@@ -20,6 +20,6 @@ Command | Description
 
 ---
 
-[![Image from Gyazo](https://i.gyazo.com/04739d11cc7849eefcec66328f112ac2.gif)](https://gyazo.com/04739d11cc7849eefcec66328f112ac2)
+[![Image from Gyazo])
 
-[![Image from Gyazo](https://i.gyazo.com/bf4631a23f08c71bb27bc5f25dad0453.gif)](https://gyazo.com/bf4631a23f08c71bb27bc5f25dad0453)
+[![Image from Gyazo])
