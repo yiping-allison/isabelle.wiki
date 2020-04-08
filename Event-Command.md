@@ -1,6 +1,6 @@
 # Event
 
-**Event** is designed to handle server-wide Animal Crossing New Horizons visitation gatherings. For example, discord members can set events to invite other server members when Celeste, Daisy Mae, or Saharah is on their island.
+**Event** is designed to handle server-wide Animal Crossing New Horizons visitation gatherings. For example, discord members can set events to invite other server members when Saharah, Celeste, or Daisy Mae is on their island.
 
 The **event** command requires two parameters: _limit_ and _msg_.
 
