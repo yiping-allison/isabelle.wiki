@@ -1,6 +1,6 @@
 # Search
 
-**Search** is designed to look up bugs and fishes from New Horizons in the _PostgreSQL_ database. The data file used in
+**Search** is designed to look up bugs and fishes from Animal Crossing New Horizons in the _PostgreSQL_ database. The data file used in
 the bot is called `data.csv`.
 
 Any changes you would like to make to the data should follow the same format as the original file. Otherwise, you may edit the source files: `dataentry.go`, `search.go`, and `search_test.go`, to match your use case.  
