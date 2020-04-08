@@ -21,7 +21,7 @@ Command | Description
 3 `?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably naming the DIY.*
 4 `?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably list price of turnips.*
 5 `?event meteor limit="#" msg="your message"`| Creates a visitation event for an ongoing meteor shower. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably mention how long event will last.*
-6 `?close event ####`| Removes event from listings. Only event host and server moderators can manually remove event listings. Events will automatically be deleted after 2 hours. #### = 4 digit event queue ID number.
+6 `?close event ####`| Removes event from listings. Only event host and administrators with bot control can manually remove event listings. Events will automatically be deleted after 2 hours. #### = 4 digit event queue ID number.
 
 
 ## Examples
