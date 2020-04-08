@@ -19,4 +19,4 @@ Command | Description
 
 [![Image from Gyazo])
 
-[![Image from Gyazo]()
+[![Image from Gyazo])
