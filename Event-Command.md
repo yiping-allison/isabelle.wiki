@@ -12,16 +12,18 @@ Both `limit` and `msg` values need to be enclosed in quotes. Using the `event` c
 
 To prevent overloading, **events are automatically deleted every two hours or so**. Events can also be **closed by either the event host, or an administrator with bot control**.
 
+Server members are limited to **one** event creation at a time.
+
 ## Commands
 
 Command | Description
 ------------ | -------------
-`?event saharah limit="#" msg="your message"`| Creates a visitation event for Saharah. # = Maximum number of visitors allotted by host (Max queue is set at 20).
-`?event celeste limit="#" msg="your message"`| Creates a visitation event for Celeste. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably mention if there's an ongoing meteor shower or not.*
-`?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably naming the DIY.*
-`?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably list price of turnips.*
-`?event meteor limit="#" msg="your message"`| Creates a visitation event for an ongoing meteor shower. # = Maximum number of visitors allotted by host (Max queue is set at 20). "your message" (max character 50) = Type a message! *Preferably mention how long event will last.*
-`?close event ####`| Removes event from listings. Only event host and administrators with bot control can manually remove event listings. Events will automatically be deleted after 2 hours. #### = 4 digit event queue ID number.
+`?event saharah limit="#" msg="your message"`| Creates a visitation event for Saharah. *Preferably mention what rare items she has.*
+`?event celeste limit="#" msg="your message"`| Creates a visitation event for Celeste. *Preferably mention if there's an ongoing meteor shower or not.*
+`?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. *Preferably naming the DIY.*
+`?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. *Preferably list price of turnips.*
+`?event meteor limit="#" msg="your message"`| Creates a visitation event for an ongoing meteor shower. *Preferably mention how long event will last.*
+`?close event ####`| Removes event from listings.
 
 
 ## Examples
