@@ -26,13 +26,12 @@ Command | Description
 
 ## Examples
 
-1. `?event saharah limit="6" msg="white rose rug stormy night wallpaper castle flooring"`
-2.  `?event celeste limit="2" msg="No meteor shower"`
-3. `?event diy limit="4" msg="Cheri is handing out golden armor DIY"`
-4. `?event daisymae limit="6" msg="Turnips on sale for 91 bells"`
-5.  `?event daisymae limit="6" msg="Staying open for 1 hr"`
-6. `?event 1234`
-7. `?close event 1234`
+* `?event saharah limit="6" msg="white rose rug stormy night wallpaper castle flooring"`
+*  `?event celeste limit="2" msg="No meteor shower"`
+* `?event diy limit="4" msg="Cheri is handing out golden armor DIY"`
+* `?event daisymae limit="6" msg="Turnips on sale for 91 bells"`
+* `?event 1234`
+* `?close event 1234`
 
 ---
 
