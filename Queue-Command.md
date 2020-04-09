@@ -4,6 +4,8 @@
 
 `queue` is used to register for an existing event. `unregister` is used to remove yourself from a queue you're in.
 
+The base application currently limits server members to only **3** _queue_ events.
+
 ## Commands
 
 Command | Description
