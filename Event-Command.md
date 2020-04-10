@@ -23,7 +23,6 @@ Command | Description
 `?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. *Preferably naming the DIY.*
 `?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. *Preferably list price of turnips.*
 `?event meteor limit="#" msg="your message"`| Creates a visitation event for an ongoing meteor shower. *Preferably mention how long event will last.*
-`?close event ####`| Removes event from listings.
 
 
 ## Examples
@@ -33,12 +32,9 @@ Command | Description
 * `?event diy limit="4" msg="Cheri is handing out golden armor DIY"`
 * `?event daisymae limit="6" msg="Turnips on sale for 91 bells"`
 * `?event 1234`
-* `?close event 1234`
 
 ---
 
 [![Image from Gyazo](https://i.gyazo.com/5aaa469f6f0be587276ff65b0274e268.gif)](https://gyazo.com/5aaa469f6f0be587276ff65b0274e268)
-
-[![Image from Gyazo](https://i.gyazo.com/d9dbb8e2293345ee4b1b91fd7024c33f.gif)](https://gyazo.com/d9dbb8e2293345ee4b1b91fd7024c33f)
 
 [![Image from Gyazo](https://i.gyazo.com/676331ca091d7742cda8f4bcf624b93f.gif)](https://gyazo.com/676331ca091d7742cda8f4bcf624b93f)
