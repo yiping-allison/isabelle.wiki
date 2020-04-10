@@ -1,4 +1,4 @@
-# CLOSE
+# Close
 
 **Close** is designed to remove listings hosted by server members.
 
