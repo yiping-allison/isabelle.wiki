@@ -1,6 +1,6 @@
 # Unregister
 
-**Unregister** is designed to remove listings hosted by server members.
+**Unregister** is designed to remove you from listings you signed up for.
 
 ## Commands
 
