@@ -22,6 +22,7 @@ Command | Description
 * `?trade Cherry Blossom Umbrella`
 * `?offer 1234 Golden Toilet DIY`
 * `?close trade 1234`
+* `?unregister trade 1234`
 
 ---
 
