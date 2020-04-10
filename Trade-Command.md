@@ -14,7 +14,7 @@ Command | Description
 ------------ | -------------
 `?trade your message` | Creates a trade listing.
 `?offer #### your message`| Posts an offer on a trade listing. #### = 4 digit trade ID number.
-`?close trade ###` | Removes trade listing. #### = 4 digit trade ID number.
+`?close trade ####` | Removes trade listing. #### = 4 digit trade ID number.
 
 
 ## Examples
