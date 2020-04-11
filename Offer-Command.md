@@ -15,4 +15,4 @@ Command | Description
 
 ---
 
-[![Image from Gyazo]()
+[![Image from Gyazo](https://i.gyazo.com/d081f510f58e8ff8e2c116d1320b26e8.gif)](https://gyazo.com/d081f510f58e8ff8e2c116d1320b26e8)
