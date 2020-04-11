@@ -8,6 +8,8 @@ To prevent overloading, **trade listings are automatically deleted every four ho
 
 Server members are limited to **five** trade listings at a time.
 
+Like the `event` command, anything within the quotes **must not contain any punctuation marks**.
+
 ## Commands
 
 Command | Description
@@ -15,8 +17,8 @@ Command | Description
 `?trade your message` | Creates a trade listing.
 
 ## Examples
-* `?trade Cherry Blossom Umbrella`
+* `?trade item="Cherry Blossom Umbrella" msg="any DIY is fine"`
 
 ---
 
-[![Image from Gyazo]()
+[![Image from Gyazo](https://i.gyazo.com/d4984f2d0d8f762c033378146b29487e.gif)](https://gyazo.com/d4984f2d0d8f762c033378146b29487e)
