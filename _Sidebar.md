@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Setup](./Setup)
+    * [External Server](./External-Server)
   * Commands
     * [Search](./Search-Command)
     * [Event](./Event-Command)
