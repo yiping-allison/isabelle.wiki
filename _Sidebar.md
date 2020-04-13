@@ -13,4 +13,5 @@
     * [Unregister](./Unregister-Command)
     * [Close](./Close-Command)
     * [Reputation](./Reputation-Command)
+  * [Advanced](./Advanced)
 
