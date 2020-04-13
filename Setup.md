@@ -11,3 +11,4 @@ Database integration is already handled by the source code, so the only database
 
 * [External Server](https://github.com/yiping-allison/isabelle/wiki/External-Server)
 * [Import Data to PostgreSQL](https://github.com/yiping-allison/isabelle/wiki/Importing-Data-to-PostgreSQL)
+* [Required Bot Config](https://github.com/yiping-allison/isabelle/wiki/Required-Bot-Configuration)
