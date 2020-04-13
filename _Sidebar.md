@@ -3,6 +3,7 @@
     * [External Server](./External-Server)
     * [Data to PostgreSQL](https://github.com/yiping-allison/isabelle/wiki/Importing-Data-to-PostgreSQL)
     * [Required Bot Config](./Required-Bot-Configuration)
+    * [Systemd](./systemd)
   * Commands
     * [Search](./Search-Command)
     * [Event](./Event-Command)
