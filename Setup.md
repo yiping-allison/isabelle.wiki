@@ -9,4 +9,4 @@ Database integration is already handled by the source code, so the only database
 
 ## Contents
 
-* External Server
+* [External Server](https://github.com/yiping-allison/isabelle/wiki/External-Server)
