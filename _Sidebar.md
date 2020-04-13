@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Setup](./Setup)
     * [External Server](./External-Server)
+    * [Data to PostgreSQL](https://github.com/yiping-allison/isabelle/wiki/Importing-Data-to-PostgreSQL)
   * Commands
     * [Search](./Search-Command)
     * [Event](./Event-Command)
