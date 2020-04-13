@@ -1,5 +1,10 @@
 # Reps
 
+**Rep** is designed to handle reputation related functionality. This feature is primarily used with trade facilitation.
+
+## Command
+
+
 
 ---
 
