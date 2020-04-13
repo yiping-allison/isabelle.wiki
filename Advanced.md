@@ -9,3 +9,4 @@ Isabelle's core functionality is split up into different packages. Since Isabell
 * [Changing Max Limits](./Max-Limits)
 * [Changing Duration](./Duration)
 * [Unrestricted Bot Channel](./Unrestricted-Bot-Channel)
+* [Adding Commands](./Adding-Commands)
