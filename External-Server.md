@@ -4,7 +4,7 @@ To run **Isabelle** on a discord server 24/7, you must move her to an Linux serv
 
 My personal cloud server choice is [Digital Ocean](https://www.digitalocean.com/). You can find a relatively cheap monthly plan if you're hosting Isabelle for your private discord server.
 
-My current cloud server is set to run using **Ubuntu 18.04**.
+My current cloud server is set to run on **Ubuntu 18.04**.
 
 ## Setting up your server
 
