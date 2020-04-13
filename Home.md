@@ -2,7 +2,7 @@
 
 ## What is Isabelle?
 
-**Isabelle** is a discord bot written in _Go_ using [DiscordGo](https://github.com/bwmarrin/discordgo). It is currently a general purpose bot, aiming to bring **Animal Crossing: New Horizons** discord server community together.
+**Isabelle** is a discord bot written in _Go_ using [DiscordGo](https://github.com/bwmarrin/discordgo). It is currently a Animal Crossing specific bot, aiming to bring **Animal Crossing: New Horizons** discord server communities together.
 
 Isabelle is designed to make community interactions such as trading and event hosting easier. All reputation applications are vetted by server moderators designated by bot controller role ID set in the configuration file (`.config`).
 
