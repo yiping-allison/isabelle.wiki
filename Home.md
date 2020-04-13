@@ -14,4 +14,4 @@ Isabelle is designed to make community interactions such as trading and event ho
 
 | Setup   | Commands | Advanced    |
 |:-------------------------------------------:|:--------:|:------:|
-| [<img src="https://images.onlinelabels.com/images/clip-art/jonata/jonata_Wrench.png" width="150" height="80" />](https://github.com/yiping-allison/isabelle/wiki/Setup) | [<img src="https://www.spybunker.com/wp-content/uploads/2013/12/SMScommands.png?x11104" width="100" height="100" />](./Commands) | [<img src="https://cdn3.iconfinder.com/data/icons/ssc-icons/512/advance_search-512.png" width="100" height="100" />]() |
+| [<img src="https://images.onlinelabels.com/images/clip-art/jonata/jonata_Wrench.png" width="150" height="80" />](https://github.com/yiping-allison/isabelle/wiki/Setup) | [<img src="https://www.spybunker.com/wp-content/uploads/2013/12/SMScommands.png?x11104" width="100" height="100" />](./Commands) | [<img src="https://cdn3.iconfinder.com/data/icons/ssc-icons/512/advance_search-512.png" width="100" height="100" />](./Advanced) |
