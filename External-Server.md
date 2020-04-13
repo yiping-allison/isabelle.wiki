@@ -26,5 +26,10 @@ Run the following command to install [Golang](https://golang.org/) on the server
 
 To install PostgreSQL, follow this [guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04).
 
+## Installing Isabelle
+
+To install Isabelle, use the following command: `go get -u github.com/yiping-allison/isabelle`
+
+This will tell Go to grab all source code files from my GitHub repository and dependencies and update them to the latest versions.
 
 
