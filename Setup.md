@@ -10,3 +10,4 @@ Database integration is already handled by the source code, so the only database
 ## Contents
 
 * [External Server](https://github.com/yiping-allison/isabelle/wiki/External-Server)
+* [Import Data to PostgreSQL](https://github.com/yiping-allison/isabelle/wiki/Importing-Data-to-PostgreSQL)
