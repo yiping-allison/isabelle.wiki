@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Set Up](./Setup)
   * Commands
     * [Search](./Search-Command)
     * [Event](./Event-Command)
