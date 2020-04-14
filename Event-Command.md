@@ -23,7 +23,8 @@ Command | Description
 `?event diy limit="#" msg="your message"`| Creates a visitation event for a villager handing out a DIY. *Preferably naming the DIY.*
 `?event daisymae limit="#" msg="your message"`| Creates a visitation event for Daisy Mae. *Preferably list price of turnips.*
 `?event meteor limit="#" msg="your message"`| Creates a visitation event for an ongoing meteor shower. *Preferably mention how long event will last.*
-
+`?event kicks limit="#" msg="your message"` | Creates a visitation event for Kicks. *Preferably mention rare items or time limit.*
+`?event turnip limit="#" msg="your message"` | Creates a visitation event for turnip selling. *Preferably mention turnip price.*
 
 ## Examples
 
@@ -31,6 +32,7 @@ Command | Description
 *  `?event celeste limit="2" msg="No meteor shower"`
 * `?event diy limit="4" msg="Cheri is handing out golden armor DIY"`
 * `?event daisymae limit="6" msg="Turnips on sale for 91 bells"`
+* `?event turnip limit="3" msg="cranny buying turnips for 300"`
 * `?event 1234`
 
 ---
